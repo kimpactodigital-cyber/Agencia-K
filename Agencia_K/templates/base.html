@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Mi Agencia{% endblock %}</title>
+
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+
+</head>
+
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<header>
+    <nav class="navbar">
+        <h2 class="logo">Agencia K</h2>
+
+        <ul> 
+            <a href="#inicio">Inicio</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#beneficios">Nosotros</a>
+            <a href="#contacto">Contacto</a>
+        </ul>
+
+        <a class="btn-whatsapp"
+           href="https://wa.me/573223658768"
+           target="_blank">
+           WhatsApp
+        </a>
+
+
+
+    </nav>
+</header>
+
+<!-- ===== CONTENIDO DINÁMICO ===== -->
+<main>
+    {% block content %}
+    {% endblock %}
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+    <div class="footer-container">
+
+        <div class="footer-col">
+            <h3>Agencia K</h3>
+            <p>Marketing digital enfocado en resultados reales.</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Servicios</h4>
+            <ul>
+                <li>Diseño Web</li>
+                <li>Optimización Web</li>
+                <li>Social Media</li>
+                <li>Asesoría</li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Contacto</h4>
+            <p>WhatsApp: +573223658768</p>
+            <p>Email: k.impactodigital@gmail.com</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Agencia K · Todos los derechos reservados</p>
+    </div>
+</footer>
+
+
+</body>
+</html>

@@ -1,0 +1,312 @@
+/* ===== RESET BÁSICO ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222;
+    background-color: #ffffff;
+    line-height: 1.6;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: white;
+    border-bottom: 1px solid #eee;
+}
+
+.logo {
+    font-weight: bold;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+.navbar a:hover {
+    color: #0077ff;
+}
+
+/* ===== BOTÓN WHATSAPP ===== */
+.btn-whatsapp {
+    background-color: #25D366;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-whatsapp:hover {
+    background-color: #1ebe5d;
+}
+
+
+/* ===== CONTENIDO ===== */
+main {
+    padding: 60px 40px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    text-align: center;
+    padding: 30px;
+    background-color: #111;
+    color: white;
+    margin-top: 60px;
+}
+
+/* ===== HERO SECTION ===== */
+
+.hero {
+    padding: 80px 10%;
+    background: linear-gradient(120deg, #f5f7fa, #ffffff);
+}
+
+.hero-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 58px;
+    max-width: 1200px;
+    margin: auto;
+    
+}
+
+.hero-image {
+    flex: 1;
+    text-align: center;
+}
+
+.hero-image img {
+    width: 420px
+}
+
+.hero-text{
+    flex: 1;
+    max-width: 520px;
+}
+
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 48px;
+    color: #555;
+}
+
+.hero-btn {
+    display: inline-block;
+    margin-top: 10px;
+    background-color: #0077ff;
+    color: white;
+    padding: 14px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero-btn:hover {
+    background-color: #005ed6;
+}
+
+.hero a {
+    display: inline-block;
+    margin-top: 40px;
+}
+
+
+
+/* ===== SERVICIOS ===== */
+
+.servicios {
+    padding: 60px 20px;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+.servicios-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.servicio {
+    background: white;
+    padding: 25px;
+    width: 260px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+.servicio a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #2585d3;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+
+.whatsapp-float {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #25D366;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+}
+
+.whatsapp-float:hover {
+    background-color: #1ebe5d;
+}
+
+
+.contacto {
+    padding: 80px 20px;
+    text-align: center;
+    background-color: #222;
+    color: white;
+}
+
+.btn-contacto {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 15px 30px;
+    background-color: #25D366;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.btn-contacto:hover {
+    background-color: #1ebe5d;
+}
+
+
+.beneficios {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: white;
+}
+
+.beneficios h2 {
+    margin-bottom: 30px;
+}
+
+.beneficios-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.beneficio {
+    background-color: #f4f4f4;
+    padding: 40px 30px;
+    width: 320px;
+    border-radius: 9px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+.beneficio p {
+    max-width: 260px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+
+.beneficio h3 {
+    margin-bottom: 15px;
+}
+
+.beneficio {
+
+    margin-bottom: 80px;
+}
+
+
+
+
+.footer {
+    background-color: #111;
+    color: white;
+    padding: 40px 20px;
+}
+
+.footer-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.footer-col {
+    flex: 1;
+    max-width: 200px;
+}
+
+.footer-col h3,
+.footer-col h4 {
+    margin-bottom: 15px;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 8px;
+}
+
+.footer-bottom {
+    margin-top: 30px;
+    text-align: center;
+    font-size: 14px;
+    color: #aaa;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: white;
+    z-index: 1000;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+body {
+    padding-top: 80px;
+}
